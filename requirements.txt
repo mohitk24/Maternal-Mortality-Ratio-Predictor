@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+plotly
+scikit-learn
+lightgbm
+nbformat
+joblib
+fastapi
+pydantic
+uvicorn
+streamlit
+requests
